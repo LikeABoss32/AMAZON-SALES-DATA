@@ -59,7 +59,7 @@ Clear insights into sales, logistics, and product demand.
 Interactive dashboard enabling data-driven decision-making.
 
 8. Screenshot
-https://github.com/Gunjan200/AMAZON-SALES-DATA/blob/main/Amazon%20Sales%20%26%20Courier%20Status%20Analysis%20Dashboard.png
+https://github.com/LikeABoss32/AMAZON-SALES-DATA/blob/main/Amazon%20Sales%20%26%20Courier%20Status%20Analysis%20Dashboard.png
    
 
 
